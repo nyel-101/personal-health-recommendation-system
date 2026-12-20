@@ -4,6 +4,7 @@ A project repository for personal-health-recommendation-system.
 
 ## Project Structure
 
+- `README.md`
 - `furry/`
 - `fury/`
 - `phr_management/`
